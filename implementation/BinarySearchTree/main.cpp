@@ -20,11 +20,11 @@
 
 void test_insert() {
     BinarySearchTree<int> bst;
-    
+
     bst.insert(50);
     assert(bst.size() == 1);
     assert(bst.find(50));
-    
+
     bst.insert(30);
     bst.insert(70);
     bst.insert(20);
@@ -32,7 +32,7 @@ void test_insert() {
     assert(bst.size() == 5);
     assert(bst.find(30));
     assert(bst.find(70));
-    
+
     std::cout << "test_insert passed" << std::endl;
 }
 
